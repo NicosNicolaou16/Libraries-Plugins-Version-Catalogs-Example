@@ -11,6 +11,7 @@ android {
     namespace = "com.nicos.libraries_plugin_version_catalogs_example"
     compileSdk = 37
     buildToolsVersion = "37.0.0"
+    compileSdkMinor = 2
 
     defaultConfig {
         applicationId = "com.nicos.libraries_plugin_version_catalogs_example"
