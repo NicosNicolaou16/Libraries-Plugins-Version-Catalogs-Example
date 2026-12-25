@@ -11,6 +11,7 @@ android {
     namespace = "com.nicos.libraries_plugin_version_catalogs_example"
     compileSdk = 37
     buildToolsVersion = "37.0.0"
+    compileSdkMinor = 2
 
     defaultConfig {
         applicationId = "com.nicos.libraries_plugin_version_catalogs_example"
@@ -50,7 +51,7 @@ android {
 
 kotlin {
     compilerOptions {
-        languageVersion = org.jetbrains.kotlin.gradle.dsl.KotlinVersion.KOTLIN_2_4
+        languageVersion = org.jetbrains.kotlin.gradle.dsl.KotlinVersion.KOTLIN_2_5
         jvmTarget = JvmTarget.fromTarget("21")
     }
 }
@@ -66,15 +67,17 @@ configurations.all {
 
 dependencies {
 
-    //My Library - https://github.com/NicosNicolaou16/ImagePickerAndroid
+    // My Library - https://github.com/NicosNicolaou16/ImagePickerAndroid
     implementation(libs.image.picker.android)
-    //My Library - https://github.com/NicosNicolaou16/PercentagesWithAnimationCompose
+    // My Library - https://github.com/NicosNicolaou16/PercentagesWithAnimationCompose
     implementation(libs.percentages.with.animation.compose)
-    //Architecture
+    // My Library - https://github.com/NicosNicolaou16/PitchKit
+    implementation(libs.pitch.kit)
+    // Architecture
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.swipe.refresh.layout)
     implementation(libs.androidx.lifecycle.runtime.ktx)
-    //Compose
+    // Compose
     implementation(libs.androidx.activity.compose)
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.ui)
