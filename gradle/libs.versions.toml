@@ -33,12 +33,15 @@ nav3Core = "1.2.2"
 material3AdaptiveNav3 = "1.3.0"
 imagePickerAndroid = "2.6.4"
 percentagesWithAnimationComposeVersion = "1.4.5"
+pitchKit = "1.0.3"
 
 [libraries]
 # My Library - https://github.com/NicosNicolaou16/ImagePickerAndroid
 image-picker-android = { group = "com.github.NicosNicolaou16", name = "ImagePickerAndroid", version.ref = "imagePickerAndroid" }
 # My Library - https://github.com/NicosNicolaou16/PercentagesWithAnimationCompose
 percentages-with-animation-compose = { group = "com.github.NicosNicolaou16", name = "PercentagesWithAnimationCompose", version.ref = "percentagesWithAnimationComposeVersion" }
+# My Library - https://github.com/NicosNicolaou16/PitchKit
+pitch-kit = { group = "com.github.NicosNicolaou16", name = "PitchKit", version.ref = "pitchKit" }
 # Architecture
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
 androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
