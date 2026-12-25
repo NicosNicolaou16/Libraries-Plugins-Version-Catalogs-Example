@@ -31,7 +31,7 @@ In this repository, Android developers can find a curated collection of commonly
 - **Target SDK:** **37**
 - **Minimum SDK:** **29**
 - **Kotlin Version:** **2.4.21**
-- **AGP Version:** **9.4.1**
+- **AGP Version:** **9.5.3**
 - **Gradle Version:** **9.9.4**
 
 ## 📚 Resources/References
